@@ -1,0 +1,17 @@
+{
+    "name": "russia-travel-website",
+    "version": "1.0.0",
+    "description": "Многостраничный сайт о путешествиях по России",
+    "main": "server.js",
+    "scripts": {
+        "start": "node server.js"
+    },
+    "keywords": [
+        "node",
+        "http",
+        "travel",
+        "russia"
+    ],
+    "author": "",
+    "license": "ISC"
+}
